@@ -1,0 +1,368 @@
+{
+  "name": "ARTEX · All matches · Reviewed",
+  "domain": "enterprise-attack",
+  "versions": {
+    "attack": "20",
+    "navigator": "4.9.0",
+    "layer": "4.5"
+  },
+  "description": "Mallory q=artex, global, 2026-12-31. Scores count distinct groups of related references per ID, without inferring incidents, sequence, success or actor identity. Parent rows without scores expand sub-techniques. See ARTEX attack map for review notes.",
+  "techniques": [
+    {
+      "techniqueID": "T1505.003",
+      "score": 4,
+      "comment": "Server Software Component / Web Shell · 5 rows · 4 references · 5 indexed, 0 proposed. P068 (Retained, S19), P071 (Retained, S21), P077 (Retained, S21), P127 (Retained, S28), P160 (Retained, S37)"
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 4,
+      "comment": "Brute Force · 4 rows · 4 references · 1 indexed, 3 proposed. P015 (Proposed, S04), P037 (Proposed, S11), P081 (Proposed, S22), P157 (Retained, S35)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1593.003",
+      "score": 4,
+      "comment": "Search Open Websites/Domains / Code Repositories · 4 rows · 4 references · 4 indexed, 0 proposed. P017 (Retained, S05), P025 (Retained, S06), P026 (Retained, S07), P111 (Retained, S25)"
+    },
+    {
+      "techniqueID": "T1594",
+      "score": 3,
+      "comment": "Search Victim-Owned Websites · 4 rows · 3 references · 0 indexed, 4 proposed. P006 (Proposed, S02), P061 (Proposed, S18), P065 (Proposed, S18), P116 (Proposed, S27)"
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 3,
+      "comment": "Exploit Public-Facing Application · 3 rows · 3 references · 3 indexed, 0 proposed. P059 (Retained, S16), P091 (Retained, S22), P140 (Retained, S30)"
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 3,
+      "comment": "Supply Chain Compromise / Compromise Software Supply Chain · 3 rows · 3 references · 1 indexed, 2 proposed. P001 (Proposed, S01), P032 (Retained, S09), P050 (Proposed, S13)"
+    },
+    {
+      "techniqueID": "T1552",
+      "score": 3,
+      "comment": "Unsecured Credentials · 3 rows · 3 references · 0 indexed, 3 proposed. P039 (Proposed, S12), P082 (Proposed, S22), P107 (Proposed, S23)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1110.004",
+      "score": 2,
+      "comment": "Brute Force / Credential Stuffing · 3 rows · 3 references · 1 indexed, 2 proposed. P130 (Retained, S28), P147 (Proposed, S33), P152 (Proposed, S34)"
+    },
+    {
+      "techniqueID": "T1595.002",
+      "score": 2,
+      "comment": "Active Scanning / Vulnerability Scanning · 3 rows · 3 references · 1 indexed, 2 proposed. P069 (Retained, S19), P161 (Proposed, S38), P162 (Proposed, S39)"
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 2,
+      "comment": "Valid Accounts · 2 rows · 2 references · 1 indexed, 1 proposed. P023 (Retained, S06), P112 (Proposed, S26)"
+    },
+    {
+      "techniqueID": "T1090.002",
+      "score": 2,
+      "comment": "Proxy / External Proxy · 2 rows · 2 references · 1 indexed, 1 proposed. P100 (Retained, S22), P137 (Proposed, S28)"
+    },
+    {
+      "techniqueID": "T1098.003",
+      "score": 2,
+      "comment": "Account Manipulation / Additional Cloud Roles · 2 rows · 2 references · 2 indexed, 0 proposed. P079 (Retained, S21), P114 (Retained, S27)"
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 2,
+      "comment": "Brute Force / Password Spraying · 2 rows · 2 references · 2 indexed, 0 proposed. P054 (Retained, S14), P063 (Retained, S18)"
+    },
+    {
+      "techniqueID": "T1213.006",
+      "score": 2,
+      "comment": "Data from Information Repositories / Databases · 2 rows · 2 references · 2 indexed, 0 proposed. P129 (Retained, S28), P142 (Retained, S31)"
+    },
+    {
+      "techniqueID": "T1528",
+      "score": 2,
+      "comment": "Steal Application Access Token · 2 rows · 2 references · 2 indexed, 0 proposed. P089 (Retained, S22), P139 (Retained, S29)"
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 2,
+      "comment": "Unsecured Credentials / Credentials In Files · 2 rows · 2 references · 2 indexed, 0 proposed. P085 (Retained, S22), P118 (Retained, S27)"
+    },
+    {
+      "techniqueID": "T1136",
+      "score": 1,
+      "comment": "Create Account · 2 rows · 1 reference · 2 indexed, 0 proposed. P126 (Retained, S28), P131 (Retained, S28)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 1,
+      "comment": "OS Credential Dumping / DCSync · 1 row · 1 reference · 1 indexed, 0 proposed. P030 (Retained, S09)"
+    },
+    {
+      "techniqueID": "T1003.008",
+      "score": 1,
+      "comment": "OS Credential Dumping / /etc/passwd and /etc/shadow · 1 row · 1 reference · 1 indexed, 0 proposed. P072 (Retained, S21)"
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 1,
+      "comment": "Data from Local System · 1 row · 1 reference · 0 indexed, 1 proposed. P049 (Proposed, S12)"
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 1,
+      "comment": "Remote Services / SMB/Windows Admin Shares · 1 row · 1 reference · 1 indexed, 0 proposed. P003 (Retained, S02)"
+    },
+    {
+      "techniqueID": "T1036.008",
+      "score": 1,
+      "comment": "Masquerading / Masquerade File Type · 1 row · 1 reference · 0 indexed, 1 proposed. P092 (Proposed, S22)"
+    },
+    {
+      "techniqueID": "T1056.001",
+      "score": 1,
+      "comment": "Input Capture / Keylogging · 1 row · 1 reference · 1 indexed, 0 proposed. P101 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "Command and Scripting Interpreter / PowerShell · 1 row · 1 reference · 1 indexed, 0 proposed. P076 (Retained, S21)"
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 1,
+      "comment": "Command and Scripting Interpreter / Windows Command Shell · 1 row · 1 reference · 1 indexed, 0 proposed. P099 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 1,
+      "comment": "Command and Scripting Interpreter / Python · 1 row · 1 reference · 1 indexed, 0 proposed. P153 (Retained, S35)"
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 1,
+      "comment": "Indicator Removal · 1 row · 1 reference · 1 indexed, 0 proposed. P042 (Retained, S12)"
+    },
+    {
+      "techniqueID": "T1087.004",
+      "score": 1,
+      "comment": "Account Discovery / Cloud Account · 1 row · 1 reference · 1 indexed, 0 proposed. P095 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 1,
+      "comment": "Proxy · 1 row · 1 reference · 1 indexed, 0 proposed. P011 (Retained, S03)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 1,
+      "comment": "Account Manipulation · 1 row · 1 reference · 1 indexed, 0 proposed. P094 (Retained, S22)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1098.001",
+      "score": 1,
+      "comment": "Account Manipulation / Additional Cloud Credentials · 1 row · 1 reference · 1 indexed, 0 proposed. P080 (Retained, S21)"
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "comment": "Ingress Tool Transfer · 1 row · 1 reference · 1 indexed, 0 proposed. P070 (Retained, S20)"
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 1,
+      "comment": "Email Collection / Remote Email Collection · 1 row · 1 reference · 1 indexed, 0 proposed. P097 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1114.003",
+      "score": 1,
+      "comment": "Email Collection / Email Forwarding Rule · 1 row · 1 reference · 1 indexed, 0 proposed. P102 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1115",
+      "score": 1,
+      "comment": "Clipboard Data · 1 row · 1 reference · 0 indexed, 1 proposed. P084 (Proposed, S22)"
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 1,
+      "comment": "Create Account / Local Account · 1 row · 1 reference · 0 indexed, 1 proposed. P096 (Proposed, S22)"
+    },
+    {
+      "techniqueID": "T1136.002",
+      "score": 1,
+      "comment": "Create Account / Domain Account · 1 row · 1 reference · 1 indexed, 0 proposed. P086 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 1,
+      "comment": "Trusted Relationship · 1 row · 1 reference · 1 indexed, 0 proposed. P113 (Retained, S26)"
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 1,
+      "comment": "Data from Information Repositories · 1 row · 1 reference · 1 indexed, 0 proposed. P120 (Retained, S28)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1213.003",
+      "score": 1,
+      "comment": "Data from Information Repositories / Code Repositories · 1 row · 1 reference · 1 indexed, 0 proposed. P103 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1530",
+      "score": 1,
+      "comment": "Data from Cloud Storage · 1 row · 1 reference · 0 indexed, 1 proposed. P075 (Proposed, S21)"
+    },
+    {
+      "techniqueID": "T1550",
+      "score": 1,
+      "comment": "Use Alternate Authentication Material · 1 row · 1 reference · 1 indexed, 0 proposed. P083 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1552.007",
+      "score": 1,
+      "comment": "Unsecured Credentials / Container API · 1 row · 1 reference · 0 indexed, 1 proposed. P104 (Proposed, S22)"
+    },
+    {
+      "techniqueID": "T1555.006",
+      "score": 1,
+      "comment": "Credentials from Password Stores / Cloud Secrets Management Stores · 1 row · 1 reference · 0 indexed, 1 proposed. P027 (Proposed, S07)"
+    },
+    {
+      "techniqueID": "T1565.001",
+      "score": 1,
+      "comment": "Data Manipulation / Stored Data Manipulation · 1 row · 1 reference · 0 indexed, 1 proposed. P044 (Proposed, S12)"
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 1,
+      "comment": "System Services / Service Execution · 1 row · 1 reference · 0 indexed, 1 proposed. P004 (Proposed, S02)"
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 1,
+      "comment": "Protocol Tunneling · 1 row · 1 reference · 1 indexed, 0 proposed. P008 (Retained, S02)"
+    },
+    {
+      "techniqueID": "T1585",
+      "score": 1,
+      "comment": "Establish Accounts · 1 row · 1 reference · 1 indexed, 0 proposed. P125 (Retained, S28)"
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 1,
+      "comment": "Develop Capabilities / Malware · 1 row · 1 reference · 0 indexed, 1 proposed. P062 (Proposed, S18)"
+    },
+    {
+      "techniqueID": "T1589.001",
+      "score": 1,
+      "comment": "Gather Victim Identity Information / Credentials · 1 row · 1 reference · 0 indexed, 1 proposed. P121 (Proposed, S28)"
+    },
+    {
+      "techniqueID": "T1595",
+      "score": 1,
+      "comment": "Active Scanning · 1 row · 1 reference · 1 indexed, 0 proposed. P009 (Retained, S02)",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1608",
+      "score": 1,
+      "comment": "Stage Capabilities · 1 row · 1 reference · 1 indexed, 0 proposed. P067 (Retained, S19)"
+    },
+    {
+      "techniqueID": "T1651",
+      "score": 1,
+      "comment": "Cloud Administration Command · 1 row · 1 reference · 1 indexed, 0 proposed. P087 (Retained, S22)"
+    },
+    {
+      "techniqueID": "T1675",
+      "score": 1,
+      "comment": "ESXi Administration Command · 1 row · 1 reference · 0 indexed, 1 proposed. P093 (Proposed, S22)"
+    },
+    {
+      "techniqueID": "T1683.001",
+      "score": 1,
+      "comment": "Generate Content / Written Content · 1 row · 1 reference · 1 indexed, 0 proposed. P002 (Retained, S01)"
+    },
+    {
+      "techniqueID": "T1505",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1593",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1195",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1003",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1021",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1036",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1056",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1059",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1087",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1114",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1555",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1565",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1569",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1587",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1589",
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1683",
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#daeafa",
+      "#65accf",
+      "#2978e5"
+    ],
+    "minValue": 1,
+    "maxValue": 4
+  },
+  "sorting": 3
+}
