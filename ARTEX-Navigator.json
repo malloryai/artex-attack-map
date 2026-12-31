@@ -1,12 +1,12 @@
 {
-  "name": "ARTEX · All matches · Reviewed",
+  "name": "ARTEX · Publisher + AOF · Reviewed",
   "domain": "enterprise-attack",
   "versions": {
     "attack": "20",
     "navigator": "4.9.0",
     "layer": "4.5"
   },
-  "description": "Mallory q=artex, global, 2026-12-31. Scores count distinct groups of related references per ID, without inferring incidents, sequence, success or actor identity. Parent rows without scores expand sub-techniques. See ARTEX attack map for review notes.",
+  "description": "Mallory q=artex, global, 2026-12-31. Publisher claims, incident / sensor / limited attack narrative and a direct link to ARTEX or another AOF. Labels apply to references. Scores count distinct groups of related references per ID, without inferring incidents, sequence, success or actor identity. Parent rows without scores expand sub-techniques. See ARTEX attack map for review notes.",
   "techniques": [
     {
       "techniqueID": "T1505.003",
@@ -33,11 +33,6 @@
       "techniqueID": "T1190",
       "score": 3,
       "comment": "Exploit Public-Facing Application · 3 rows · 3 references · 3 indexed, 0 proposed. P059 (Retained, S16), P091 (Retained, S22), P140 (Retained, S30)"
-    },
-    {
-      "techniqueID": "T1195.002",
-      "score": 3,
-      "comment": "Supply Chain Compromise / Compromise Software Supply Chain · 3 rows · 3 references · 1 indexed, 2 proposed. P001 (Proposed, S01), P032 (Retained, S09), P050 (Proposed, S13)"
     },
     {
       "techniqueID": "T1552",
@@ -74,6 +69,11 @@
       "techniqueID": "T1110.003",
       "score": 2,
       "comment": "Brute Force / Password Spraying · 2 rows · 2 references · 2 indexed, 0 proposed. P054 (Retained, S14), P063 (Retained, S18)"
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 2,
+      "comment": "Supply Chain Compromise / Compromise Software Supply Chain · 2 rows · 2 references · 1 indexed, 1 proposed. P032 (Retained, S09), P050 (Proposed, S13)"
     },
     {
       "techniqueID": "T1213.006",
@@ -115,16 +115,6 @@
       "techniqueID": "T1021.002",
       "score": 1,
       "comment": "Remote Services / SMB/Windows Admin Shares · 1 row · 1 reference · 1 indexed, 0 proposed. P003 (Retained, S02)"
-    },
-    {
-      "techniqueID": "T1036.008",
-      "score": 1,
-      "comment": "Masquerading / Masquerade File Type · 1 row · 1 reference · 0 indexed, 1 proposed. P092 (Proposed, S22)"
-    },
-    {
-      "techniqueID": "T1056.001",
-      "score": 1,
-      "comment": "Input Capture / Keylogging · 1 row · 1 reference · 1 indexed, 0 proposed. P101 (Retained, S22)"
     },
     {
       "techniqueID": "T1059.001",
@@ -182,11 +172,6 @@
       "techniqueID": "T1114.003",
       "score": 1,
       "comment": "Email Collection / Email Forwarding Rule · 1 row · 1 reference · 1 indexed, 0 proposed. P102 (Retained, S22)"
-    },
-    {
-      "techniqueID": "T1115",
-      "score": 1,
-      "comment": "Clipboard Data · 1 row · 1 reference · 0 indexed, 1 proposed. P084 (Proposed, S22)"
     },
     {
       "techniqueID": "T1136.001",
@@ -286,11 +271,6 @@
       "comment": "ESXi Administration Command · 1 row · 1 reference · 0 indexed, 1 proposed. P093 (Proposed, S22)"
     },
     {
-      "techniqueID": "T1683.001",
-      "score": 1,
-      "comment": "Generate Content / Written Content · 1 row · 1 reference · 1 indexed, 0 proposed. P002 (Retained, S01)"
-    },
-    {
       "techniqueID": "T1505",
       "showSubtechniques": true
     },
@@ -308,14 +288,6 @@
     },
     {
       "techniqueID": "T1021",
-      "showSubtechniques": true
-    },
-    {
-      "techniqueID": "T1036",
-      "showSubtechniques": true
-    },
-    {
-      "techniqueID": "T1056",
       "showSubtechniques": true
     },
     {
@@ -348,10 +320,6 @@
     },
     {
       "techniqueID": "T1589",
-      "showSubtechniques": true
-    },
-    {
-      "techniqueID": "T1683",
       "showSubtechniques": true
     }
   ],
