@@ -11,7 +11,7 @@ Select a step to see its source, MITRE ATT&CK mapping and defensive checks. Arro
 - The reference has `claim_origin=publisher` and an `attack_narrative` of `incident`, `sensor` or `limited`.
 - The procedure links directly to ARTEX or another agentic offensive framework (AOF).
 
-The reference labels describe the article as a whole. Check the procedure and its source for simulations, guidance or unverified claims. **All matches** includes the full text search, even when a procedure has no framework link.
+The reference labels describe the article as a whole. When every reference qualifies, only the framework link excludes procedures. The report identifies the simulated banking exercises separately. Check individual procedures for guidance or unverified claims. **All matches** includes the full text search, even when a procedure has no framework link.
 
 ## Downloads
 

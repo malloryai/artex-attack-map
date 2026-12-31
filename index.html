@@ -350,6 +350,9 @@ button.chip:hover{background:#dceaff}
  .breakdown>span{width:100%}
  .breakdown>span,#narratives{font-size:12px}
 }
+#scopeNote{color:var(--muted);font-size:13px;margin:-6px auto 18px;line-height:1.55}
+#scopeNote button{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:720px){#scopeNote{font-size:12px;margin-top:-3px;margin-bottom:14px}}
 </style>
 </head>
 <body>
@@ -381,6 +384,7 @@ button.chip:hover{background:#dceaff}
  </div>
  <div class="breakdown"><span>Attack narrative</span><div id="narratives"></div><button class="link" data-page="sources">How it works</button></div>
 </div>
+<p class="wrap" id="scopeNote"></p>
 <main class="wrap">
 <section id="paths" aria-label="Reported ARTEX activity">
  <div class="maplayout">
@@ -891,6 +895,11 @@ function renderReport(next){
   return button('ids',group.map(x=>x.n).join(','),title,'');
  });
  const eligible=rows.filter(x=>referenceMatches(refs[x.ref]));
+ const benchmarks=visibleRows.filter(x=>isSimulation(x.ref));
+ const allIncident=Object.values(refs).every(r=>r.claim_origin==='publisher'&&r.attack_narrative==='incident');
+ const context=allIncident?'All '+Object.keys(refs).length+' references are labeled Publisher · Incident. ':'';
+ const rule=scope==='focus'&&eligible.length===rows.length?'The AOF filter removes '+(eligible.length-focusRows.length)+' unlinked procedures. ':'';
+ $('scopeNote').innerHTML=context+rule+'Results include guidance and '+evidenceLink(benchmarks,plural(benchmarks.length,'benchmark procedure'))+'.';
  $('selectionNote').textContent=cnt(eligible,'ref')+' of '+Object.keys(refs).length+' references match the publisher and attack narrative filters. '+(eligible.length-focusRows.length)+' of their procedures lack a framework link. The default view keeps '+focusRows.length+' procedures from '+cnt(focusRows,'ref')+' references. Choose All matches to inspect every search result.';
  const names=unique(visibleRows.flatMap(x=>x.aofs)).sort();
  $('which').innerHTML=options({all:'All frameworks',...Object.fromEntries(names.map(name=>[name,name])),...(visibleRows.some(x=>!x.aofs.length)?{none:'No AOF link'}:{})});
