@@ -2,7 +2,16 @@
 
 [Open the interactive report](https://malloryai.github.io/artex-attack-map/)
 
-Explore reported activity involving ARTEX. Select a step to inspect its source, the MITRE ATT&CK mapping and the defensive checks. Arrows follow the sequence described by a source. Dashed lines connect observations that have no established order.
+Select a step to see its source, MITRE ATT&CK mapping and defensive checks. Arrows follow the sequence described by a source. Dashed lines connect observations with no established order.
+
+## Procedure selection
+
+**Publisher + AOF** starts with the global `artex` procedure search. It keeps a procedure when both conditions apply.
+
+- The reference has `claim_origin=publisher` and an `attack_narrative` of `incident`, `sensor` or `limited`.
+- The procedure links directly to ARTEX or another agentic offensive framework (AOF).
+
+The reference labels describe the article as a whole. Check the procedure and its source for simulations, guidance or unverified claims. **All matches** includes the full text search, even when a procedure has no framework link.
 
 ## Downloads
 
@@ -10,7 +19,9 @@ Explore reported activity involving ARTEX. Select a step to inspect its source, 
 - [Procedure review CSV](https://malloryai.github.io/artex-attack-map/ARTEX-procedures.csv)
 - [Standalone HTML](https://raw.githubusercontent.com/malloryai/artex-attack-map/main/index.html)
 
-The matrix separates Mallory’s original labels from the analyst review. The CSV preserves both in `indexed_id` and `reviewed_id`. A blank reviewed ID indicates insufficient evidence for a technique. Navigator scores count groups of related references. They do not measure the number of intrusions.
+These links use the default selection. For the complete dataset, select **All matches** in the report and use the download buttons. Use **Export rows** in Procedures for a filtered CSV. The matrix can export a Navigator layer for the selected mapping mode.
+
+The CSV shows the reference labels, linked frameworks and mapping decisions. Compare `indexed_id` with `reviewed_id` to see the effect of the review. A blank reviewed ID indicates insufficient evidence for a technique. Navigator scores count groups of related references. They do not measure the number of intrusions.
 
 To use the report offline, save `index.html` and open it in a browser. The report embeds the data and both downloads.
 
